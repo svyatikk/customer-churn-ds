@@ -22,6 +22,10 @@
 
 [Открыть приложение Customer Churn Prediction](https://customer-churn-ds-z3gtxrp9uxdtuq7ff68kdf.streamlit.app/)
 
+### Интерфейс приложения
+
+![Интерфейс Customer Churn Prediction](reports\images\streamlit_app.png)
+
 ## Данные и их подготовка
 
 В проекте используется датасет IBM Telco Customer Churn.
