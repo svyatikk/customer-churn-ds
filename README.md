@@ -94,7 +94,7 @@ customer-churn-ds/
 ### 1. Клонирование репозитория
 
 ```bash
-git clone <ссылка-на-репозиторий>
+git clone https://github.com/svyatikk/customer-churn-ds.git
 cd customer-churn-ds
 ```
 
