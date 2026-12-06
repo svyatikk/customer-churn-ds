@@ -24,7 +24,7 @@
 
 ### Интерфейс приложения
 
-![Интерфейс Customer Churn Prediction](reports\images\streamlit_app.png)
+![Интерфейс Customer Churn Prediction](reports\images\streamlit_app_e.png)
 
 ## Данные и их подготовка
 
