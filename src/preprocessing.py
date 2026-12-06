@@ -6,10 +6,6 @@ from sklearn.preprocessing import StandardScaler, OneHotEncoder
 
 
 def clean_data(df):
-    """
-    Приводит TotalCharges к числовому формату
-    и обрабатывает пропущенные значения.
-    """
     df = df.copy()
 
     df["TotalCharges"] = pd.to_numeric(
@@ -23,10 +19,6 @@ def clean_data(df):
 
 
 def build_preprocessor(X):
-    """
-    Создаёт предобработчик для числовых
-    и категориальных признаков.
-    """
     numeric_features = X.select_dtypes(
         include=["number"]
     ).columns.tolist()
